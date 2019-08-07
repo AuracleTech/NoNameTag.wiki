@@ -1,0 +1,1 @@
+Just a plugin that removed name tag on top of players head on player join, no config needed
